@@ -1,0 +1,12 @@
+{
+  "name": "claude-trading-view",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "signal": "node signal.js"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.55.0",
+    "dotenv": "^16.0.0"
+  }
+}
